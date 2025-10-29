@@ -1,0 +1,6 @@
+Two teams, each consisting of 5 players, fight each other to reach and destroy the enemys castle (base, throne),
+while simultaneously protecting their own to control the path - three lines (top - top, central - mid and bottom - bot) connecting the castles.
+The game also has a map depicting timings - buffs and a health bar on the hero icon.
+Each player controls his own character (hero). Weaker, computer-controlled characters called "minions" appear at team castles and follow three
+lines to the opposing team's castle, fighting enemies and towers. There is also a system.
+The main task is the complete destruction of the opponents' central castle.
